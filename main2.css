@@ -1,0 +1,8 @@
+body{background-color:black;                                                              background-size:0;
+line-height: 1;                                                                                  padding: 0;} 
+header{text-align: center;                                                                    background:#000000;                                                                               color: rgb(153, 13, 13);                                                                            padding: 1rem;}     
+logo{width: 0px;                                               margin-bottom:1rem ;}                                              
+main{max-width:0px;                                                                            margin:auto;                                                                                 padding: 1rem;}                                
+section{margin-bottom: 2rem;}
+h2{color: #222;                                                                      margin-bottom:2rem;}
+footer{text-align: center;                                                              background:#551e1e;                                                                         color:rgb(65, 64, 64);                                                                              padding: 1rem;                                                                                    margin-top:}
